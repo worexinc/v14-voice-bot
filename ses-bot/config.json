@@ -1,0 +1,7 @@
+{
+  "token": "TOKEN",
+  "clientId": "CLIENT_ID",
+  "guildId": "SUNUCU_ID",
+  "voiceChannelId": "SES_KANAL_ID",
+  "ownerId": "KURUCU_ID"
+}
